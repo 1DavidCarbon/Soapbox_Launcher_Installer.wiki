@@ -30,12 +30,12 @@
 
 <h1>If you can't run the launcher, you may want to do this</h1>
 
-**Step 1:** Right click on GameLauncher.exe -> click "Properties"
+<h3>Step 1: Right click on GameLauncher.exe -> click "Properties"</h3>
 
 ### Step 2: Look for this:
 ![](https://i.heyitsleo.io/explorer_2018-09-08_16-26-30.png)
 
-**Step 3:** Make sure "Unblock" is checked, then click "OK".
+<h3>Step 3: Make sure "Unblock" is checked, then click "OK".</h3>
 
 **If you don't see the "Security" text, then you're already good to go.**
 
