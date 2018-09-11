@@ -5,7 +5,7 @@
 
 **OR**
 
-**Step 1 (Installer):** Well when a new version is released and when you install the new package, the installer will delete the old game launcher to have a clean installation *(if you have an existing installation! If not do Step 1 (ZIP!)).* It will not touch nor mess with your game location settings. The installer will than proceed to install a clean updated install for you.
+**Step 1 (Installer):** Well when a new version is released and when you install the new package, the installer will delete the old game launcher to have a clean installation *(if you have an existing installation!.)* It will not touch nor mess with your game location settings. The installer will than proceed to install a clean updated install for you.
 
 **Step 2:** Install .NET Framework v4.5. The launcher requires that version. So make sure you have it!
 [Download .NET Framework v4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653 " Microsoft .NET Framework 4.5 ")
