@@ -50,3 +50,23 @@ Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhP
 * Drift mod 
 * Vinyl Manager 
 * Graphics mod
+
+<h2> World Evolve Server </h2>
+
+* Bad language is restricted.*
+* The use of cheats and other software, which gives an advantage in races, is forbidden.*
+* Vinyls containing: Unprincipled lexicon, pornography, swastika, etc. are prohibited.*/****
+* The sale of accounts is prohibited.*
+* Spam is not allowed in chat.*
+* The use of server bugs is not allowed.***
+* It is forbidden to impersonate the administration of the project.**
+* It's restricted to give anybody your account.**
+* It is forbidden to create obscene nicknames.**
+
+**Don't even try to dodge the ban. All of your accounts will be banned, and your IP will get blacklisted then if you will try to.**
+
+*Permanent Ban **Account Ban ***Profile Reset/Deletion  ****Car Removal
+
+<h2> HUE Racers Server </h2>
+
+By playing on the server you agree to the above rules. Rules can be updated. Not knowing the rules does not absolve from responsibility.
