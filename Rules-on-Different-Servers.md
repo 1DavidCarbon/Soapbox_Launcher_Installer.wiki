@@ -33,5 +33,19 @@
 * Disregarding Ingame Moderators/Admins
 * Depending On The Moderator Or Admin Present Punishment May Vary
 
-Souce: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhPctPwr_gjomDWz_IyV6lCcubFRzqk/edit#)
+Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhPctPwr_gjomDWz_IyV6lCcubFRzqk/edit#)
 <h2> PL Server </h2>
+<h3>Not allowed</h3>
+
+* Intentional collisions (RAMMING), as well as driving against the current. Allowed only among friends. 
+* Double-shifting on drags 
+* Using programs interfering with the game (i.e. cheats: * Bot for team escapes * Speed hack, smooth walls, tank mode, etc.)
+
+<p>_Anyone who gets caught or delinquent will get Banned Forever! _</p>
+
+<h3>Exceptions</h3>
+
+* Camera Hack 
+* Drift mod 
+* Vinyl Manager 
+* Graphics mod
