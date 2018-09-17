@@ -34,7 +34,8 @@
 * Depending On The Moderator Or Admin Present Punishment May Vary
 
 Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhPctPwr_gjomDWz_IyV6lCcubFRzqk/edit#)
-<h2> PL Server </h2>
+
+<h2> World Online PL Server </h2>
 <h3>Not allowed</h3>
 
 * Intentional collisions (RAMMING), as well as driving against the current. Allowed only among friends. 
