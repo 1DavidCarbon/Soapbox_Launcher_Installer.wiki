@@ -3,24 +3,24 @@
 
 <h2>APEX US/EU</h2>
 
-`1. Respect Each other.`
+* Respect Each other.
 
-`2. Don’t  Bypass The Swear Filter Ingame.`
+* Don’t  Bypass The Swear Filter Ingame.
 
-`3. NSFW Content eg. Vinyls Are Not Allowed.`
+* NSFW Content eg. Vinyls Are Not Allowed.
 
-`4. The Use Of Hacks Is Not Permitted.`
-  `4a.  We allow the use of drift trainers/vinyl managers`
+* The Use Of Hacks Is Not Permitted.
+* a.  We allow the use of drift trainers/vinyl managers
 
-`5. Play Fair.`
+* Play Fair.
 
-`6. No Swear Words / Offensive names on your driver name or driver motto`
+* No Swear Words / Offensive names on your driver name or driver motto
 
-`7. Listen To The Ingame Moderators / Administrators.`
+* Listen To The Ingame Moderators / Administrators.
 
-`8. Speak your language in the appropriate channel.`
+* Speak your language in the appropriate channel.
 
-`9. Don’t spam/flood the channel with the same message or random strings of numbers and letters, single characters also fall under this.`
+* Don’t spam/flood the channel with the same message or random strings of numbers and letters, single characters also fall under this.
 
 <h3> Punishment And Consequences </h3>
 
