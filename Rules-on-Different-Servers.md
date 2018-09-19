@@ -2,7 +2,7 @@
 <p>These are a set of rules on different servers. These are subject to change over time.</p>
 
 [Soapbox](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#apex-useu) 
-| [World Online PL](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-online-pl-server-) | [World Evolve](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-evolve-server-)
+| [World Online PL](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-online-pl-server-) | [World Evolve](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-evolve-server-) | [HUE Racers](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-hue-racers-server-)
 
 <h2>APEX US/EU</h2>
 
@@ -64,4 +64,21 @@ Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhP
 
 <h2> HUE Racers Server </h2>
 
-By playing on the server you agree to the above rules. Rules can be updated. Not knowing the rules does not absolve from responsibility.
+* Cheats Hacks, bots, money, cheat engine, modifications to the game files, etc.*
+* BUG Abuse You may not directly or indirectly benefit from any exploit of a game failure or anomaly such as 'speedbug' for example.*
+* Chat of the game Spam, flood, formation of a gang, instigation, encouragement, encouragement to verbal violence and fights of any nature, marketing, commercial advertisement and etc.** (Unless its a continuous problem than it will be permanent)
+* Nickname lowercase letters, offensive / obscene content and etc.*
+* To harass, persecute, threaten or cause distress and/or unwanted attention, etc.** (Unless its a continuous problem than it will be permanent)
+* Language obscene/offensive Offensive, abusive, defamatory, libelous, slanderous, obscene or sexually explicit content.** (Unless it's a continuous problem than it will be permanent)
+* Discrimination/racism Reference to racist, hateful, discriminatory, ethnically offensive, sexist or content that refers to prejudice as to sexual orientation.** (Unless it's a continuous problem than it will be permanent)
+* Disrespect to administrators Insults, offenses, ironic, sarcastic or jocular comments, harassing, hindering or impeding the work of the management team.** (Unless it's a continuous problem than it will be permanent)
+
+*Permanent Ban **Temporary Ban
+
+<h3>Exceptions</h3>
+
+* Doubleshift/Multishift Technique is allowed in drag races
+* Ramming is a unique and extraordinary technique practiced by some members (not punishable)
+* Vinyl Manager (used for backup and manipulation of vinyls)
+* Game Chat (?)
+<h2> By playing on any server (even if not mentioned) you agree to their rules. Rules can be updated and changed at any time. It's your responsibility to keep in check of the rules. Not knowing the rules does not absolve from responsibility. </h2>
