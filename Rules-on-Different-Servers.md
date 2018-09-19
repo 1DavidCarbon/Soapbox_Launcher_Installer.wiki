@@ -1,10 +1,10 @@
 <h1> Welcome to the rules section </h1>
 <p>These are a set of rules on different servers. These are subject to change over time.</p>
 
-[Soapbox](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#apex-useu) 
+[Apex Open Beta](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#apex-open-beta) 
 | [World Online PL](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-online-pl-server-) | [World Evolve](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-world-evolve-server-) | [HUE Racers](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/wiki/Rules-on-Different-Servers#-hue-racers-server-)
 
-<h2>APEX US/EU</h2>
+<h2>APEX Open Beta</h2>
 
 * Respect Each other.
 * Don’t  Bypass The Swear Filter In-game.
