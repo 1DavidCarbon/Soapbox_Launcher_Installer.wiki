@@ -1,6 +1,6 @@
 <h1> Performance Guide </h1>
 
-Click the [Need For Speed: World Google Doc](https://docs.google.com/spreadsheets/d/1yrhm7bII1jCucw8YhpJfwNxUBvx5pArbfGS06HOx1Hw/edit#gid=0) if you are no interested in the extra information and research.
+Click the <a rel="nofollow noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1yrhm7bII1jCucw8YhpJfwNxUBvx5pArbfGS06HOx1Hw/edit#gid=0" target="_blank"><b>Need For Speed: World Google Doc</b></a> if you are no interested in the extra information and research.
 
 <div class="smallfont">
 <strong>Need For Speed World Performance Guide</strong>
