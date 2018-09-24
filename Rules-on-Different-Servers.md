@@ -63,6 +63,7 @@ Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhP
 *When using Drift Trainer, Restart your game in order to play Multiplayer!* You will get a permanent ban!
 
 *Permanent Ban **Account Ban ***Profile Reset/Deletion  ****Car Removal
+
 (Updated: 9-10-2018)
 <h2> HUE Racers Server </h2>
 
