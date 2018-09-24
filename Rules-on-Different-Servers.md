@@ -60,8 +60,10 @@ Source: [Soapbox Race World](https://docs.google.com/document/d/1TJN1VxPcaQoSnhP
 
 **Don't even try to dodge the ban. All of your accounts will be banned, and your IP will get blacklisted then if you will try to.**
 
-*Permanent Ban **Account Ban ***Profile Reset/Deletion  ****Car Removal
+*When using Drift Trainer, Restart your game in order to play Multiplayer!* You will get a permanent ban!
 
+*Permanent Ban **Account Ban ***Profile Reset/Deletion  ****Car Removal
+(Updated: 9-10-2018)
 <h2> HUE Racers Server </h2>
 
 * Cheats Hacks, bots, money, cheat engine, modifications to the game files, etc.*
