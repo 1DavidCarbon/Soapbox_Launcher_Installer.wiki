@@ -5,7 +5,7 @@ The certificate I used is a self-signed certificate and would have to be manuall
 If you want to check who is on the root authority you can use the following URLS:
 - <del>https://crl.soapboxraceworld.ml/soapbox-race-world/data/</del> `Suspended Domain`
 - https://crl.davidcarbon.ml/soapbox-race-world/data/
-- https://sbrw-crl.davidcarbon.dev/soapbox-race-world/data/
+- <del>https://sbrw-crl.davidcarbon.dev/soapbox-race-world/data/</del> `Updated Format`
 - https://crl-sbrw.davidcarbon.download/soapbox-race-world/data/
 
 Hopefully this can get adopted in some form but I bet someone would say that this is a real stupid idea ¯\_(ツ)_/¯
