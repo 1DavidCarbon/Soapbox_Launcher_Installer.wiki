@@ -2,6 +2,7 @@
 [![Total Downloads](https://img.shields.io/github/downloads/1DavidCarbon/Soapbox_Launcher_Installer/total.svg?colorB=informational&label=downloads&logo=GitHub&style=flat)](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/releases/latest) 
 ----
 ### Build 2.1.6.x
+[![](https://img.shields.io/github/downloads/1DavidCarbon/Soapbox_Launcher_Installer/2.1.6.2/total)](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/releases/2.1.6.2)
 [![](https://img.shields.io/github/downloads/1DavidCarbon/Soapbox_Launcher_Installer/2.1.6.1/total)](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/releases/2.1.6.1)
 ### Build 2.1.5.x
 [![](https://img.shields.io/github/downloads/1DavidCarbon/Soapbox_Launcher_Installer/2.1.5.0/total)](https://github.com/1DavidCarbon/Soapbox_Launcher_Installer/releases/2.1.5.0)
