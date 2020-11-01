@@ -6,14 +6,17 @@ If you want to check and verify the installer (to check for tampering) please do
 
 Method 1:
 - Check the Certificate that was used to sign the file
- - https://sbrw-crl.davidcarbon.download/DavidCarbon_ca.crt
+ - <del>https://sbrw-crl.davidcarbon.download/DavidCarbon_ca.crt</del>
+ - https://davidcarbon.gitlab.io/certificate-authority/sbrw/DavidCarbon_CA.crt
   - This would always ensure that the installer version is not tampered
 
 To manually create the certificate just visit the link here:
-- https://sbrw-crl.davidcarbon.dev/soapbox-race-world/DavidCarbon_ca.txt
+- <del>https://sbrw-crl.davidcarbon.dev/soapbox-race-world/DavidCarbon_ca.txt</del>
+- https://davidcarbon.gitlab.io/certificate-authority/sbrw/DavidCarbon_CA.txt
 
 Or go stright the Installer's CRT. to check and verify
-- https://sbrw-crl.davidcarbon.download/origin_ca.txt
+- <del>https://sbrw-crl.davidcarbon.download/origin_ca.txt</del>
+- https://davidcarbon.gitlab.io/certificate-authority/sbrw/origin_ca.txt
  - This method will require you the user to manually check the signatures by command line or application to check
 
 Hopefully this can get adopted in some form but I bet someone would say that this is a real stupid idea ¯\_(ツ)_/¯
